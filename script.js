@@ -1,20 +1,18 @@
-
-
 const movies = [
-    { title: "Legally Blonde", year: 2001, type: "movie", rating: 5, favorite: false, recent: false },
-    { title: "The Woman King", year: 2022, type: "movie", rating: 5, favorite: false, recent: false },
-    { title: "The Hunger Games", year: 2012, type: "movie", rating: 4, favorite: false, recent: false },
-    { title: "Barbie", year: 2023, type: "movie", rating: 4, favorite: false, recent: false },
-    { title: "Enola Holmes", year: 2020, type: "movie", rating: 4, favorite: false, recent: false },
-    { title: "One Day", year: 2024, type: "show", rating: null, favorite: false, recent: true },
-    { title: "Crazy Rich Asians", year: 2018, type: "movie", rating: 2, favorite: false, recent: false },
+    { title: "Legally Blonde", year: 2001, type: "movie", rating: 4.1, favorite: false, recent: false },
+    { title: "The Woman King", year: 2022, type: "movie", rating: 4.8, favorite: false, recent: false },
+    { title: "The Hunger Games", year: 2012, type: "movie", rating: 4.7, favorite: false, recent: false },
+    { title: "Barbie", year: 2023, type: "movie", rating: 4.1, favorite: false, recent: false },
+    { title: "Enola Holmes", year: 2020, type: "movie", rating: 3.8, favorite: false, recent: false },
+    { title: "One Day", year: 2024, type: "show", rating: 4.4, favorite: true, recent: true },
+    { title: "Crazy Rich Asians", year: 2018, type: "movie", rating: 2.1, favorite: false, recent: false },
     { title: "The Notebook", year: 2004, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Me Before You", year: 2016, type: "movie", rating: null, favorite: false, recent: false },
+    { title: "Me Before You", year: 2016, type: "movie", rating: 4, favorite: false, recent: false },
     { title: "The Fault in Our Stars", year: 2014, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Titanic", year: 1997, type: "movie", rating: null, favorite: false, recent: false },
     { title: "10 Things I Hate About You", year: 1999, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "The Kissing Booth", year: 2018, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "The Devil Wears Prada", year: 2006, type: "movie", rating: null, favorite: false, recent: false },
+    { title: "The Kissing Booth", year: 2018, type: "movie", rating: 2.1, favorite: false, recent: false },
+    { title: "The Devil Wears Prada", year: 2006, type: "movie", rating: 3.7, favorite: false, recent: false },
     { title: "Little Women", year: 2019, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Cruella", year: 2021, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Divergent", year: 2014, type: "movie", rating: null, favorite: false, recent: false },
@@ -44,7 +42,7 @@ const movies = [
     { title: "Up", year: 2009, type: "movie", rating: null, favorite: false, recent: false },
     { title: "WALL-E", year: 2008, type: "movie", rating: null, favorite: false, recent: false },
     { title: "The Platform", year: 2019, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "I Am Legend", year: 2007, type: "movie", rating: null, favorite: false, recent: false },
+    { title: "I Am Legend", year: 2007, type: "movie", rating: 3.8, favorite: false, recent: false },
     { title: "World War Z", year: 2013, type: "movie", rating: null, favorite: false, recent: false },
     { title: "The Day After Tomorrow", year: 2004, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Love and Monsters", year: 2020, type: "movie", rating: null, favorite: false, recent: false },
@@ -65,11 +63,11 @@ const movies = [
     { title: "Kung Fu Panda", year: 2008, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Madagascar", year: 2005, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Ice Age", year: 2002, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "The Vow", year: 2012, type: "movie", rating: null, favorite: true, recent: false },
+    { title: "The Vow", year: 2012, type: "movie", rating: 5.0, favorite: true, recent: false },
     { title: "Interstellar", year: 2014, type: "movie", rating: null, favorite: false, recent: false },
     { title: "The Martian", year: 2015, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Passengers", year: 2016, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Snowpiercer", year: 2013, type: "movie", rating: null, favorite: false, recent: false },
+    { title: "Snowpiercer", year: 2013, type: "movie", rating: 3.9, favorite: false, recent: false },
     { title: "Dune", year: 2021, type: "movie", rating: null, favorite: false, recent: false },
     { title: "The Adam Project", year: 2022, type: "movie", rating: null, favorite: false, recent: false },
     { title: "The 100", year: null, type: "show", rating: null, favorite: false, recent: false },
@@ -77,133 +75,198 @@ const movies = [
     { title: "Jurassic World", year: 2015, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Your Name", year: 2016, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Leave the World Behind", year: 2023, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Coco", year: 2017, type: "movie", rating: null, favorite: false, recent: false },
+    { title: "Coco", year: 2017, type: "movie", rating: 4.0, favorite: true, recent: false },
     { title: "Toy Story", year: 1995, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Toy Story 2", year: 1999, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Cars", year: 2006, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Just Breathe", year: null, type: "movie", genre: "thriller", rating: null, favorite: false, recent: true}
+    { title: "Just Breathe", year: null, type: "movie", genre: "thriller", rating: 2.0, favorite: false, recent: true}
 ];
 
-console.log(movies.length)
-
+// app.js — all the page logic. The `movies` array lives in script.js.
 
 const movieTrack = document.querySelector("#movie-track");
-
-const recentMovies = movies.filter(movie => movie.recent);
-
-
-recentMovies.forEach(movie => {
-    const movieCard = document.createElement("div");
-    movieCard.classList.add("movie-card");
-
-    const details = [
-        movie.type.toUpperCase(),
-        movie.year,
-        movie.genre?.toUpperCase()
-    ].filter(Boolean).join(" · ");
-
-    movieCard.innerHTML = `
-        <div class="movie-poster-placeholder">
-            <span>RECENTLY WATCHED</span>
-            <h3>${movie.title}</h3>
-        </div>
-
-        <div class="movie-card-info">
-            <p class="movie-meta">${details}</p>
-            <p class="movie-rating">
-                ${movie.rating === null ? "Not rated yet" : `★ ${movie.rating}/5`}
-            </p>
-        </div>
-    `;
-
-    movieTrack.appendChild(movieCard);
-});
-
-
 const searchInput = document.querySelector("#search-input");
 const searchButton = document.querySelector("#search-btn");
-
 const resultsPanel = document.querySelector("#results-panel");
 const resultsList = document.querySelector("#results-list");
 const resultsCount = document.querySelector("#results-count");
+const resultsMessage = document.querySelector("#results-message");
+const mediaButtons = document.querySelectorAll(".media-btn");
 
+let activeType = null; // null = all, "movie" or "show"
+
+/* ---------- helpers ---------- */
+
+function ratingText(movie) {
+    return movie.rating === null ? "Not rated yet" : `★ ${movie.rating}/5`;
+}
+
+function makeEl(tag, className, text) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text !== undefined) el.textContent = text;
+    return el;
+}
+
+/* ---------- recently watched carousel ---------- */
+
+function renderRecent() {
+    movies.filter(m => m.recent).forEach(movie => {
+        const card = makeEl("div", "movie-card");
+
+        const poster = makeEl("div", "movie-poster-placeholder");
+        poster.appendChild(makeEl("h3", "", movie.title));
+        applyPoster(movie, poster);
+
+        const info = makeEl("div", "movie-card-info");
+        const details = [movie.type.toUpperCase(), movie.year, movie.genre?.toUpperCase()]
+            .filter(Boolean).join(" · ");
+        info.append(makeEl("p", "movie-meta", details), makeEl("p", "movie-rating", ratingText(movie)));
+
+        card.append(poster, info);
+        movieTrack.appendChild(card);
+
+    });
+}
+
+function scrollCarousel(direction) {
+    const card = movieTrack.querySelector(".movie-card");
+    const step = card ? card.offsetWidth + 22 : 240;
+    movieTrack.scrollBy({ left: direction * step, behavior: "smooth" });
+}
+
+document.querySelector("#prev-btn").addEventListener("click", () => scrollCarousel(-1));
+document.querySelector("#next-btn").addEventListener("click", () => scrollCarousel(1));
+
+/* ---------- results ---------- */
+
+function showResults(list, message) {
+    resultsMessage.textContent = message || "";
+    resultsPanel.classList.add("is-visible");
+    resultsCount.hidden = false;
+    resultsCount.textContent = `${list.length} ${list.length === 1 ? "RESULT" : "RESULTS"}`;
+    resultsList.replaceChildren();
+
+    if (list.length === 0) {
+        resultsList.appendChild(makeEl("p", "no-results", "No results found."));
+        return;
+    }
+
+    list.forEach((movie, index) => {
+        const card = makeEl("div", "result-card");
+        const poster = makeEl("div", "result-poster", String(index + 1).padStart(2, "0"));
+        applyPoster(movie, poster);
+
+        const info = makeEl("div", "result-info");
+        info.append(
+            makeEl("span", "result-type", `${movie.type.toUpperCase()}${movie.year ? " · " + movie.year : ""}`),
+            makeEl("h3", "", movie.title),
+            makeEl("p", "", ratingText(movie)),
+            makeEl("span", "result-status in-library", movie.favorite ? "♥ Favorite" : "In your library")
+        );
+
+        card.append(poster, info);
+        resultsList.appendChild(card);
+    });
+
+    document.querySelector("#third-section").scrollIntoView({ behavior: "smooth" });
+}
+
+function hideResults() {
+    resultsPanel.classList.remove("is-visible");
+    resultsCount.hidden = true;
+    resultsMessage.textContent = "";
+}
 
 function searchLibrary() {
     const query = searchInput.value.trim().toLowerCase();
 
-    // Don't show anything if the search is empty
-    if (!query) {
-        resultsPanel.classList.remove("is-visible");
-        resultsCount.hidden = true;
+    if (!query && !activeType) {
+        hideResults();
         return;
     }
 
-    // Find matching titles
-    const matches = movies.filter(movie =>
-        movie.title.toLowerCase().includes(query)
+    const matches = movies.filter(m =>
+        m.title.toLowerCase().includes(query) && (!activeType || m.type === activeType)
     );
 
-    // Show the results area
-    resultsPanel.classList.add("is-visible");
-    resultsCount.hidden = false;
-    resultsCount.textContent = `${matches.length} RESULTS`;
-
-    // Clear previous results
-    resultsList.replaceChildren();
-
-    if (matches.length === 0) {
-        const message = document.createElement("p");
-        message.classList.add("no-results");
-        message.textContent = "No results found.";
-        resultsList.appendChild(message);
-        return;
-    }
-
-    // Display matching movies
-    matches.forEach((movie, index) => {
-        const card = document.createElement("div");
-        card.classList.add("result-card");
-
-        const poster = document.createElement("div");
-        poster.classList.add("result-poster");
-        poster.textContent = String(index + 1).padStart(2, "0");
-
-        const info = document.createElement("div");
-        info.classList.add("result-info");
-
-        const type = document.createElement("span");
-        type.classList.add("result-type");
-        type.textContent =
-            `${movie.type.toUpperCase()}${movie.year ? " · " + movie.year : ""}`;
-
-        const title = document.createElement("h3");
-        title.textContent = movie.title;
-
-        const details = document.createElement("p");
-        details.textContent =
-            movie.rating === null
-                ? "Not rated yet"
-                : `★ ${movie.rating}/5`;
-
-        const status = document.createElement("span");
-        status.classList.add("result-status", "in-library");
-        status.textContent = "In your library";
-
-        info.append(type, title, details, status);
-        card.append(poster, info);
-
-        resultsList.appendChild(card);
-    });
+    const label = activeType ? (activeType === "movie" ? "movies" : "shows") : "everything";
+    showResults(matches, query ? `Searching ${label} for "${searchInput.value.trim()}"` : `All ${label}`);
 }
 
-
-// Search button
 searchButton.addEventListener("click", searchLibrary);
+searchInput.addEventListener("keydown", e => { if (e.key === "Enter") searchLibrary(); });
 
-// Search when pressing Enter
-searchInput.addEventListener("keydown", event => {
-    if (event.key === "Enter") {
+/* ---------- Shows / Movies filter ---------- */
+
+mediaButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+        const type = btn.dataset.type;
+        activeType = activeType === type ? null : type; // click again to turn off
+        mediaButtons.forEach(b => b.classList.toggle("active", b.dataset.type === activeType));
         searchLibrary();
-    }
+    });
 });
 
+/* ---------- Rate my taste ---------- */
+
+document.querySelector("#rate-taste-btn").addEventListener("click", () => {
+    const rated = movies.filter(m => m.rating !== null);
+    if (rated.length === 0) {
+        showResults([], "You haven't rated anything yet.");
+        return;
+    }
+    const average = rated.reduce((sum, m) => sum + m.rating, 0) / rated.length;
+    const loved = rated.filter(m => m.rating >= 4).sort((a, b) => b.rating - a.rating);
+    showResults(
+        loved,
+        `You rated ${rated.length} of ${movies.length} titles, average ★ ${average.toFixed(1)}/5. Your top picks:`
+    );
+});
+
+/* ---------- Recommend me something ---------- */
+
+document.querySelector("#recommend-btn").addEventListener("click", () => {
+    const pool = movies.filter(m => m.rating === null && !m.recent && (!activeType || m.type === activeType));
+    if (pool.length === 0) {
+        showResults([], "Nothing left to recommend.");
+        return;
+    }
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    showResults([pick], "Not rated yet. Maybe tonight? Click again for another.");
+});
+
+const TMDB_KEY = "33342fcd18c339b0221ec3dfe02fa4aa";
+const IMG_BASE = "https://image.tmdb.org/t/p/w342";
+
+async function getPoster(movie) {
+    const cacheKey = `poster:${movie.title}:${movie.year}`;
+    const cached = localStorage.getItem(cacheKey);
+    if (cached !== null) return cached; // "" means TMDB had no poster
+
+    const kind = movie.type === "show" ? "tv" : "movie";
+    const yearField = kind === "tv" ? "first_air_date_year" : "year";
+    const yearPart = movie.year ? `&${yearField}=${movie.year}` : "";
+    const url = `https://api.themoviedb.org/3/search/${kind}?api_key=${TMDB_KEY}&query=${encodeURIComponent(movie.title)}${yearPart}`;
+
+    try {
+        const res = await fetch(url);
+        const data = await res.json();
+        const path = data.results?.[0]?.poster_path;
+        const full = path ? IMG_BASE + path : "";
+        localStorage.setItem(cacheKey, full); // remember it, so each poster is only fetched once
+        return full;
+    } catch {
+        return ""; // offline or blocked: keep the placeholder
+    }
+}
+
+async function applyPoster(movie, el) {
+    const url = movie.poster || await getPoster(movie);
+    if (!url) return;
+    el.replaceChildren();
+    el.style.backgroundImage = `url("${url}")`;
+    el.setAttribute("role", "img");
+    el.setAttribute("aria-label", `${movie.title} poster`);
+}
+renderRecent();
