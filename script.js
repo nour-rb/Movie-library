@@ -5,72 +5,75 @@ const movies = [
     { title: "Barbie", year: 2023, type: "movie", rating: 4.1, favorite: false, recent: false },
     { title: "Enola Holmes", year: 2020, type: "movie", rating: 3.8, favorite: false, recent: false },
     { title: "One Day", year: 2024, type: "show", rating: 4.4, favorite: true, recent: true },
-    { title: "Crazy Rich Asians", year: 2018, type: "movie", rating: 2.1, favorite: false, recent: false },
-    { title: "The Notebook", year: 2004, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Me Before You", year: 2016, type: "movie", rating: 4, favorite: false, recent: false },
-    { title: "The Fault in Our Stars", year: 2014, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Titanic", year: 1997, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "10 Things I Hate About You", year: 1999, type: "movie", rating: null, favorite: false, recent: false },
+    { title: "Breaking Bad", year: 2008, type: "show", rating: 5.0, favorite: true, recent: false },
+    { title: "The Hunting Wives", year: 2025, type: "show", rating: 4.9, favorite: false, recent: true },
+    { title: "The Altruists", year: 2026, type: "show", rating: 4.1, favorite: false, recent: true },
+    { title: "Crazy Rich Asians", year: 2018, type: "movie", rating: 2.1, favorite: false, recent: true },
+    { title: "The Notebook", year: 2004, type: "movie", rating: 4.0, favorite: false, recent: false },
+    { title: "Me Before You", year: 2016, type: "movie", rating: 4.3, favorite: false, recent: false },
+    { title: "The Fault in Our Stars", year: 2014, type: "movie", rating: 3.7, favorite: false, recent: false },
+    { title: "Titanic", year: 1997, type: "movie", rating: 4.3, favorite: false, recent: false },
+    { title: "10 Things I Hate About You", year: 1999, type: "movie", rating: 3.6, favorite: false, recent: false },
     { title: "The Kissing Booth", year: 2018, type: "movie", rating: 2.1, favorite: false, recent: false },
     { title: "The Devil Wears Prada", year: 2006, type: "movie", rating: 3.7, favorite: false, recent: false },
-    { title: "Little Women", year: 2019, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Cruella", year: 2021, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Divergent", year: 2014, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "The Maze Runner", year: 2014, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Twilight", year: 2008, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Pirates of the Caribbean: The Curse of the Black Pearl", year: 2003, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Jumanji: Welcome to the Jungle", year: 2017, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Home Alone", year: 1990, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "White Chicks", year: 2004, type: "movie", rating: null, favorite: false, recent: false },
+    { title: "Little Women", year: 2019, type: "movie", rating: 4.4, favorite: false, recent: false },
+    { title: "Cruella", year: 2021, type: "movie", rating: 3.9, favorite: false, recent: false },
+    { title: "Divergent", year: 2014, type: "movie", rating: 4.1, favorite: false, recent: false },
+    { title: "The Maze Runner", year: 2014, type: "movie", rating: 3.9, favorite: false, recent: false },
+    { title: "Twilight", year: 2008, type: "movie", rating: 4.8, favorite: false, recent: false },
+    { title: "Pirates of the Caribbean: The Curse of the Black Pearl", year: 2003, type: "movie", rating: 4.0, favorite: false, recent: false },
+    { title: "Jumanji: Welcome to the Jungle", year: 2017, type: "movie", rating: 3.6, favorite: false, recent: false },
+    { title: "Home Alone", year: 1990, type: "movie", rating: 3.8, favorite: false, recent: false },
+    { title: "White Chicks", year: 2004, type: "movie", rating: 4.1, favorite: false, recent: false },
     { title: "Frozen", year: 2013, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Gone Girl", year: 2014, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Now You See Me", year: 2013, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "After", year: 2019, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "A Quiet Place", year: 2018, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Bird Box", year: 2018, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Final Destination", year: 2000, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Jennifer's Body", year: 2009, type: "movie", rating: null, favorite: false, recent: false },
+    { title: "Gone Girl", year: 2014, type: "movie", rating: 4.2, favorite: false, recent: false },
+    { title: "Now You See Me", year: 2013, type: "movie", rating: 4.0, favorite: false, recent: false },
+    { title: "After", year: 2019, type: "movie", rating: 4.3, favorite: false, recent: false },
+    { title: "A Quiet Place", year: 2018, type: "movie", rating: 3.9, favorite: false, recent: false },
+    { title: "Bird Box", year: 2018, type: "movie", rating: 3.9, favorite: false, recent: false },
+    { title: "Final Destination", year: 2000, type: "movie", rating: 2.1, favorite: false, recent: false },
+    { title: "Jennifer's Body", year: 2009, type: "movie", rating: 3.6, favorite: false, recent: false },
     { title: "Zootopia", year: 2016, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Minions", year: 2015, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Finding Nemo", year: 2003, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Ratatouille", year: 2007, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Corpse Bride", year: 2005, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "The Age of Adaline", year: 2015, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "The Twilight Saga: New Moon", year: 2009, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "The Hunger Games: Catching Fire", year: 2013, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Gladiator II", year: 2024, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Up", year: 2009, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "WALL-E", year: 2008, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "The Platform", year: 2019, type: "movie", rating: null, favorite: false, recent: false },
+    { title: "Finding Nemo", year: 2003, type: "movie", rating: 4.2, favorite: false, recent: false },
+    { title: "Ratatouille", year: 2007, type: "movie", rating: 4.5, favorite: false, recent: false },
+    { title: "Corpse Bride", year: 2005, type: "movie", rating: 4.1, favorite: false, recent: false },
+    { title: "The Age of Adaline", year: 2015, type: "movie", rating: 4.4, favorite: false, recent: false },
+    { title: "The Twilight Saga: New Moon", year: 2009, type: "movie", rating: 3.2, favorite: false, recent: false },
+    { title: "The Hunger Games: Catching Fire", year: 2013, type: "movie", rating: 4.0, favorite: false, recent: false },
+    { title: "Gladiator II", year: 2024, type: "movie", rating: 3.8, favorite: false, recent: true },
+    { title: "Up", year: 2009, type: "movie", rating: 4.5, favorite: false, recent: false },
+    { title: "WALL-E", year: 2008, type: "movie", rating: 4.6, favorite: false, recent: false },
+    { title: "The Platform", year: 2019, type: "movie", rating: 4.1, favorite: false, recent: false },
     { title: "I Am Legend", year: 2007, type: "movie", rating: 3.8, favorite: false, recent: false },
-    { title: "World War Z", year: 2013, type: "movie", rating: null, favorite: false, recent: false },
+    { title: "World War Z", year: 2013, type: "movie", rating: 3.5, favorite: false, recent: false },
     { title: "The Day After Tomorrow", year: 2004, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Love and Monsters", year: 2020, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Don't Look Up", year: 2021, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "The Hunger Games: Mockingjay – Part 1", year: 2014, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "The Hunger Games: Mockingjay – Part 2", year: 2015, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Maze Runner: The Scorch Trials", year: 2015, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Maze Runner: The Death Cure", year: 2018, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Divergent: Insurgent", year: 2015, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Divergent: Allegiant", year: 2016, type: "movie", rating: null, favorite: false, recent: false },
+    { title: "Love and Monsters", year: 2020, type: "movie", rating: 3.1, favorite: false, recent: false },
+    { title: "Don't Look Up", year: 2021, type: "movie", rating: 3.9, favorite: false, recent: false },
+    { title: "The Hunger Games: Mockingjay – Part 1", year: 2014, type: "movie", rating: 4.1, favorite: false, recent: false },
+    { title: "The Hunger Games: Mockingjay – Part 2", year: 2015, type: "movie", rating: 4.0, favorite: false, recent: false },
+    { title: "Maze Runner: The Scorch Trials", year: 2015, type: "movie", rating: 3.8, favorite: false, recent: false },
+    { title: "Maze Runner: The Death Cure", year: 2018, type: "movie", rating: 3.6, favorite: false, recent: false },
+    { title: "Divergent: Insurgent", year: 2015, type: "movie", rating: 3.9, favorite: false, recent: false },
+    { title: "Divergent: Allegiant", year: 2016, type: "movie", rating: 3.9, favorite: false, recent: false },
     { title: "The Twilight Saga: Eclipse", year: 2010, type: "movie", rating: null, favorite: false, recent: false },
     { title: "The Twilight Saga: Breaking Dawn – Part 1", year: 2011, type: "movie", rating: null, favorite: false, recent: false },
     { title: "The Twilight Saga: Breaking Dawn – Part 2", year: 2012, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Train to Busan", year: 2016, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "#Alive", year: 2020, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "The Lion King", year: 1994, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "How to Train Your Dragon", year: 2010, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Kung Fu Panda", year: 2008, type: "movie", rating: null, favorite: false, recent: false },
+    { title: "#Alive", year: 2020, type: "movie", rating: 3.6, favorite: false, recent: false },
+    { title: "The Lion King", year: 1994, type: "movie", rating: 4.0, favorite: false, recent: false },
+    { title: "How to Train Your Dragon", year: 2010, type: "movie", rating: 4.1, favorite: false, recent: false },
+    { title: "Kung Fu Panda", year: 2008, type: "movie", rating: 4.2, favorite: false, recent: false },
     { title: "Madagascar", year: 2005, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Ice Age", year: 2002, type: "movie", rating: null, favorite: false, recent: false },
     { title: "The Vow", year: 2012, type: "movie", rating: 5.0, favorite: true, recent: false },
-    { title: "Interstellar", year: 2014, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "The Martian", year: 2015, type: "movie", rating: null, favorite: false, recent: false },
+    { title: "Interstellar", year: 2014, type: "movie", rating: 4.3, favorite: false, recent: false },
+    { title: "The Martian", year: 2015, type: "movie", rating: 3.9, favorite: false, recent: false },
     { title: "Passengers", year: 2016, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Snowpiercer", year: 2013, type: "movie", rating: 3.9, favorite: false, recent: false },
-    { title: "Dune", year: 2021, type: "movie", rating: null, favorite: false, recent: false },
+    { title: "Dune", year: 2021, type: "movie", rating: 3.9, favorite: false, recent: true },
     { title: "The Adam Project", year: 2022, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "The 100", year: null, type: "show", rating: null, favorite: false, recent: false },
+    { title: "The 100", year: null, type: "show", rating: 4.3, favorite: false, recent: false },
     { title: "Jurassic Park", year: 1993, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Jurassic World", year: 2015, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Your Name", year: 2016, type: "movie", rating: null, favorite: false, recent: false },
@@ -79,7 +82,8 @@ const movies = [
     { title: "Toy Story", year: 1995, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Toy Story 2", year: 1999, type: "movie", rating: null, favorite: false, recent: false },
     { title: "Cars", year: 2006, type: "movie", rating: null, favorite: false, recent: false },
-    { title: "Just Breathe", year: null, type: "movie", genre: "thriller", rating: 2.0, favorite: false, recent: true}
+    { title: "Just Breathe", year: null, type: "movie", genre: "thriller", rating: 2.0, favorite: false, recent: true },
+    { title: "Man on Fire", year: null, type: "show", rating: 4.4, favorite: true, recent: true }
 ];
 
 // app.js — all the page logic. The `movies` array lives in script.js.
@@ -110,8 +114,8 @@ function makeEl(tag, className, text) {
 
 /* ---------- recently watched carousel ---------- */
 
-function renderRecent() {
-    movies.filter(m => m.recent).forEach(movie => {
+function renderFavorites() {
+    movies.filter(m => m.favorite).forEach(movie => {
         const card = makeEl("div", "movie-card");
 
         const poster = makeEl("div", "movie-poster-placeholder");
@@ -121,7 +125,8 @@ function renderRecent() {
         const info = makeEl("div", "movie-card-info");
         const details = [movie.type.toUpperCase(), movie.year, movie.genre?.toUpperCase()]
             .filter(Boolean).join(" · ");
-        info.append(makeEl("p", "movie-meta", details), makeEl("p", "movie-rating", ratingText(movie)));
+        info.append(makeEl("p", "movie-meta", details));
+        if (movie.rating !== null) info.append(makeEl("p", "movie-rating", ratingText(movie)));
 
         card.append(poster, info);
         movieTrack.appendChild(card);
@@ -208,32 +213,89 @@ mediaButtons.forEach(btn => {
     });
 });
 
-/* ---------- Rate my taste ---------- */
+/* ---------- Suggest + Rate forms (popup) ---------- */
 
-document.querySelector("#rate-taste-btn").addEventListener("click", () => {
-    const rated = movies.filter(m => m.rating !== null);
-    if (rated.length === 0) {
-        showResults([], "You haven't rated anything yet.");
+// 1) Make a free form at formspree.io, then paste your form link here:
+const FORM_ENDPOINT = "https://formspree.io/f/mwlbljwz";
+
+const dialog = document.querySelector("#feedback-dialog");
+const form = document.querySelector("#feedback-form");
+const formStatus = document.querySelector("#form-status");
+const submitBtn = document.querySelector("#form-submit");
+const starButtons = document.querySelectorAll(".star-btn");
+let formMode = "suggest";
+let chosenRating = 0;
+
+function paintStars() {
+    starButtons.forEach(btn => {
+        const on = Number(btn.dataset.value) <= chosenRating;
+        btn.classList.toggle("on", on);
+        btn.setAttribute("aria-checked", Number(btn.dataset.value) === chosenRating);
+    });
+}
+
+function openForm(mode) {
+    formMode = mode;
+    form.reset();
+    chosenRating = 0;
+    paintStars();
+    formStatus.textContent = "";
+    submitBtn.disabled = false;
+    form.querySelector("#dialog-title").textContent =
+        mode === "suggest" ? "Recommend me something" : "Rate my taste";
+    form.querySelector("#dialog-hint").textContent =
+        mode === "suggest" ? "Tell me a movie or show I should watch." : "How good is my taste? Be honest.";
+    form.querySelector("#suggest-fields").hidden = mode !== "suggest";
+    form.querySelector("#rate-fields").hidden = mode !== "rate";
+    form.querySelector("#suggest-title").required = mode === "suggest";
+    form.querySelector("#message-label").textContent =
+        mode === "suggest" ? "Why should I watch it? (optional)" : "Why? (optional)";
+    dialog.showModal();
+}
+
+document.querySelector("#recommend-btn").addEventListener("click", () => openForm("suggest"));
+document.querySelector("#rate-taste-btn").addEventListener("click", () => openForm("rate"));
+document.querySelector("#dialog-close").addEventListener("click", () => dialog.close());
+dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); }); // click outside
+
+starButtons.forEach(btn => btn.addEventListener("click", () => {
+    chosenRating = Number(btn.dataset.value);
+    paintStars();
+    formStatus.textContent = "";
+}));
+
+form.addEventListener("submit", async e => {
+    e.preventDefault();
+
+    if (formMode === "rate" && chosenRating === 0) {
+        formStatus.textContent = "Please pick a star rating first.";
         return;
     }
-    const average = rated.reduce((sum, m) => sum + m.rating, 0) / rated.length;
-    const loved = rated.filter(m => m.rating >= 4).sort((a, b) => b.rating - a.rating);
-    showResults(
-        loved,
-        `You rated ${rated.length} of ${movies.length} titles, average ★ ${average.toFixed(1)}/5. Your top picks:`
-    );
-});
-
-/* ---------- Recommend me something ---------- */
-
-document.querySelector("#recommend-btn").addEventListener("click", () => {
-    const pool = movies.filter(m => m.rating === null && !m.recent && (!activeType || m.type === activeType));
-    if (pool.length === 0) {
-        showResults([], "Nothing left to recommend.");
+    if (FORM_ENDPOINT.includes("YOUR_FORM_ID")) {
+        formStatus.textContent = "The form isn't connected yet.";
         return;
     }
-    const pick = pool[Math.floor(Math.random() * pool.length)];
-    showResults([pick], "Not rated yet. Maybe tonight? Click again for another.");
+
+    const data = new FormData(form);
+    data.set("type", formMode === "suggest" ? "Recommendation" : "Taste rating");
+    if (formMode === "rate") data.set("stars", `${chosenRating}/5`);
+    data.set("_subject", `Movie library: ${formMode === "suggest" ? "new recommendation" : "new taste rating"}`);
+
+    submitBtn.disabled = true;
+    formStatus.textContent = "Sending...";
+    try {
+        const res = await fetch(FORM_ENDPOINT, {
+            method: "POST",
+            body: data,
+            headers: { Accept: "application/json" }
+        });
+        if (!res.ok) throw new Error("bad response");
+        formStatus.textContent = "Thank you! Sent ♥";
+        setTimeout(() => dialog.close(), 1500);
+    } catch {
+        formStatus.textContent = "Something went wrong. Please try again.";
+        submitBtn.disabled = false;
+    }
 });
 
 const TMDB_KEY = "33342fcd18c339b0221ec3dfe02fa4aa";
@@ -269,4 +331,4 @@ async function applyPoster(movie, el) {
     el.setAttribute("role", "img");
     el.setAttribute("aria-label", `${movie.title} poster`);
 }
-renderRecent();
+renderFavorites();

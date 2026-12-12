@@ -4,95 +4,64 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My movie library</title>
+    <meta name="description" content="My personal movie and show ratings.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,
-    wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-            <div class="header-content">
-                <img class="logo" src="images/RATING.png" alt="logo">
-            
-                <nav class="navbar">
-                    <a href="#">Menu</a>
-                    <a href="#">Home</a>
-                    <a href="#">Movies</a>
-                    <a href="#">About</a>
-                </nav>
-            </div>
+        <div class="header-content">
+            <img class="logo" src="images/RATING.png" alt="logo">
+            <nav class="navbar">
+                <a href="#first-section">Home</a>
+                <a href="#second-section">Favorites</a>
+                <a href="#third-section">Results</a>
+            </nav>
+        </div>
     </header>
 
-    
     <section id="first-section">
         <div class="search-container">
-            <input
-                type="search"
-                id="search-input"
-                placeholder="Search movies or shows..."
-            >
+            <input type="search" id="search-input" placeholder="Search movies or shows...">
             <button class="search-btn" id="search-btn">Search</button>
         </div>
 
         <div class="media-buttons">
-            <button class="media-btn">Shows</button>
-            <button class="media-btn">Movies</button>
+            <button class="media-btn" data-type="show">Shows</button>
+            <button class="media-btn" data-type="movie">Movies</button>
         </div>
     </section>
 
-
-    
     <section id="second-section">
-
         <div class="section-heading">
-            <h2>Recently Watched</h2>
-
+            <h2>All-Time Favorites</h2>
             <div class="carousel-buttons">
-                <button class="arrow-btn" id="prev-btn">
-                    &#10094;
-                </button>
-
-                <button class="arrow-btn" id="next-btn">
-                    &#10095;
-                </button>
+                <button class="arrow-btn" id="prev-btn" aria-label="Previous">&#10094;</button>
+                <button class="arrow-btn" id="next-btn" aria-label="Next">&#10095;</button>
             </div>
         </div>
 
         <div class="movie-carousel">
-            <div class="movie-track" id="movie-track">
-
-                <!-- Movie cards will be added here using JavaScript -->
-
-            </div>
+            <div class="movie-track" id="movie-track"></div>
         </div>
-
     </section>
 
-
-    
- 
     <section id="third-section">
-
         <div class="results-heading">
             <div>
                 <h2>Results</h2>
-                <p id="results-message"> </p>
+                <p id="results-message"></p>
             </div>
-
             <span class="results-count" id="results-count" hidden></span>
         </div>
 
         <div class="results-panel" id="results-panel">
-            <div class="results-list" id="results-list">
-                <!-- Search results appear here -->
-            </div>
+            <div class="results-list" id="results-list"></div>
         </div>
-
     </section>
 
-    
-   
     <section id="fourth-section">
         <div class="bottom-buttons">
             <button id="rate-taste-btn">Rate My Taste</button>
@@ -101,10 +70,46 @@
     </section>
 
 
+    <dialog id="feedback-dialog">
+        <form id="feedback-form">
+            <button type="button" class="dialog-close" id="dialog-close" aria-label="Close">&times;</button>
+            <h2 id="dialog-title"></h2>
+            <p id="dialog-hint"></p>
+
+            <div id="suggest-fields">
+                <label for="suggest-title">Movie or show</label>
+                <input type="text" id="suggest-title" name="suggestion" maxlength="100">
+            </div>
+
+            <div id="rate-fields" hidden>
+                <div class="stars" role="radiogroup" aria-label="Rating">
+                    <button type="button" class="star-btn" data-value="1" role="radio" aria-label="1 star">&#9733;</button>
+                    <button type="button" class="star-btn" data-value="2" role="radio" aria-label="2 stars">&#9733;</button>
+                    <button type="button" class="star-btn" data-value="3" role="radio" aria-label="3 stars">&#9733;</button>
+                    <button type="button" class="star-btn" data-value="4" role="radio" aria-label="4 stars">&#9733;</button>
+                    <button type="button" class="star-btn" data-value="5" role="radio" aria-label="5 stars">&#9733;</button>
+                </div>
+            </div>
+
+            <label for="form-message" id="message-label"></label>
+            <textarea id="form-message" name="message" rows="3" maxlength="500"></textarea>
+
+            <label for="form-name">Your name (optional)</label>
+            <input type="text" id="form-name" name="name" maxlength="50">
+
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+
+            <p id="form-status" role="status"></p>
+            <button type="submit" id="form-submit">Send</button>
+        </form>
+    </dialog>
+
     <footer>
         <a href="https://github.com/nour-rb">My Github</a>
-        <a href="www.linkedin.com/in/aya-roubhi">My LinkedIn</a>
+        <a href="https://www.linkedin.com/in/aya-roubhi">My LinkedIn</a>
+        <span class="tmdb-credit">This product uses the TMDB API but is not endorsed or certified by TMDB.</span>
     </footer>
+
     <script src="script.js"></script>
 </body>
 </html>
